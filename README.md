@@ -7,6 +7,12 @@ There are **2 versions** of the game:
 - **Terminal / CLI version** (`game.py`): fetches country data, builds 4-option flag questions, and runs directly in the terminal.
 - **Streamlit web app** (`app.py`): 
 
+## Live Demo
+
+Play the Streamlit version directly in your browser:
+- [Flag Quiz on Streamlit](https://countryflagsquiz.streamlit.app/)
+
+
 ## Setup
 
 1. Get an API key from [REST Countries](https://restcountries.com/).
@@ -47,5 +53,6 @@ python game.py
 
 ## Streamlit Version
 
-The Streamlit app (`app.py`) is deployed separately and also linked/hosted in this repo. If you run it locally, set `API_KEY` the same way and run `streamlit run app.py`.
+- **Live demo:** [https://countryflagsquiz.streamlit.app/](https://countryflagsquiz.streamlit.app/)
+- **Run locally:** Set `API_KEY` as described above and run `streamlit run app.py`.
 
